@@ -2,7 +2,7 @@
 #include <iostream>
 using namespace std;
 
-class Docente : Persona {
+class Docente : public Persona {
 	private :
 		string codigo, nit, profesion;
 		float salario;
@@ -17,4 +17,38 @@ class Docente : Persona {
 		profesion = prof;
 		salario = sal;
 		}
+		
+	void setCui (string cui){cui = cui;}
+	void setNombres (string nom ){nombres = nom;}
+	void setApellidos (string ape){apellidos = ape;}
+	void setDireccion (string dir){direccion= dir; }
+	void setFechaNacimiento (string fn){fecha_nacimiento= fn; }
+	void setTelefono (int tel){telefono= tel;}
+	void setGenero (bool gen){genero= gen; }
+	void setCodigo (string cod){codigo= cod; }
+	void setNit (string n){nit= n; }
+	void setSalario (float sal){salario= sal; }
+	void setProfesion (string prof){profesion= prof; }
+	
+	//get(mostrar)
+	string geCui (){return cui;}
+	string getNombres (){return nombres;}
+	string getApellidos (){return apellidos;}
+	string getDireccion (){return direccion;}
+	string getFechaNacimiento (){return fecha_nacimiento;}
+	int getTelefono (){return telefono;}
+	bool getGenero (){return genero;}
+	string getCodigo (){return codigo;}
+	string getNit (){return nit;}
+	float getSalario (){return salario;}
+	string getProfesion (){return profesion;}
+
+
+		void leer();
+	void mostrarDocente (){
+    cout << "--- Datos Docente ---" << endl;
+    cout << "Nombre: " << nombres << " " << apellidos << endl;
+    cout << "NIT: " << nit << "  Salario: " << salario << endl;
+}
+			
 };
